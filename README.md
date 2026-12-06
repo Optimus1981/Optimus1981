@@ -1,16 +1,19 @@
-## Hi there 👋
+-# Hoi, ik ben Menno (`Optimus1981`) 👋
 
-<!--
-**Optimus1981/Optimus1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech-liefhebber en tweaker met een focus op **Linux**, **hardware-integratie**, **dual-boot systemen** en **biometrische beveiliging**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🖥️ Huidige Setup & Omgeving
+* **Besturingssystemen:** Dual-boot **Windows 11** & **Kali Linux** (op gescheiden SSD's)
+* **Biometrie & Authenticatie:**
+  * **Lenovo Performance IR Camera:** Gezichtsherkenning via Windows Hello & `howdy` (PAM) op Kali Linux
+  * **Blestech Betterlife Fingerprint (`347d:00f0`):** Vingerafdrukherkenning via Windows Hello & gepatchte `libfprint` MOC-driver op Kali Linux
+  * **Hardware Security:** YubiKey (FIDO2 / WebAuthn)
+
+---
+
+### 📂 Uitgelicht Project
+* **[mafpmoc-3274-8012-log](../mafpmoc-3274-8012-log)**  
+  *Hardware-diagnose van een defecte Microarray (`3274:8012`) vingerafdrukscanner, dual-boot IR-camera configuratie en het patchen van de `libfprint` Match-on-Chip driver voor de Betterlife `347d:00f0` sensor.*
+->
