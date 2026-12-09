@@ -13,7 +13,8 @@ Tech-liefhebber en tweaker met een focus op **Linux**, **hardware-integratie**, 
 
 ---
 
-### 📂 Uitgelicht Project
+### 📂 Uitgelichte Projecten
 * **[mafpmoc-3274-8012-log](../mafpmoc-3274-8012-log)**  
   *Hardware-diagnose van een defecte Microarray (`3274:8012`) vingerafdrukscanner, dual-boot IR-camera configuratie en het patchen van de `libfprint` Match-on-Chip driver voor de Betterlife `347d:00f0` sensor.*
-->
+* **[kali-linux-setup-log](../kali-linux-setup-log)**  
+  *Persoonlijk logboek met geteste oplossingen voor desktop-, driver- en hardwareproblemen in Kali Linux (Xfce), zoals Flameshot XDG-portals, Bluetooth autosuspend en Blueman.*
